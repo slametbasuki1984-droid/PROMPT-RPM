@@ -1,0 +1,6 @@
+{
+  "name": "SplitWise AI - Smart Receipt & Bill Splitter",
+  "description": "Split bills effortlessly with AI receipt parsing and natural language expense assignments.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
